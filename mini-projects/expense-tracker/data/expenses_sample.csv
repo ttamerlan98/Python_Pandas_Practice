@@ -1,0 +1,21 @@
+date,category,amount_azn,payment_method,note
+2026-11-02,Groceries,48.50,card,Supermarket weekly shop
+2026-11-03,Transport,12.00,card,Metro and bus top-up
+2026-11-05,Coffee,6.50,cash,Latte before class
+2026-11-07,Books,34.00,card,Python workbook
+2026-11-09,Utilities,62.40,card,Electricity and internet
+2026-11-12,Groceries,53.20,card,Vegetables and meat
+2026-11-14,Eating Out,27.00,card,Lunch with classmates
+2026-11-14,Eating Out,27.00,card,Lunch with classmates
+2026-11-17,Transport,15.50,cash,Taxi ride
+2026-11-20,Coffee,7.00,card,
+2026-11-22,Groceries,41.80,card,Supermarket restock
+2026-11-26,Subscriptions,19.90,card,Cloud storage plan
+2026-12-01,Transport,14.00,card,Metro top-up
+2026-12-03,Groceries,59.40,card,Monthly staples
+2026-12-06,Coffee,6.00,cash,Americano
+2026-12-08,Utilities,68.10,card,Gas and internet
+2026-12-11,Eating Out,31.50,card,Dinner
+2026-12-15,Books,45.00,card,Statistics textbook
+2026-12-19,Groceries,38.75,card,Market groceries
+2026-12-23,Subscriptions,19.90,card,Cloud storage plan

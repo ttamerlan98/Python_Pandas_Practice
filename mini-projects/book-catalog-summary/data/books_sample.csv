@@ -1,0 +1,31 @@
+book_id,title,author,genre,year,pages,rating,language
+1,Python for Data Analysis,Wes McKinney,Data,2022,579,4.4,en
+2,Storytelling with Data,Cole Nussbaumer Knaflic,Data,2015,288,4.5,en
+3,Naked Statistics,Charles Wheelan,Data,2013,282,4.2,en
+4,Designing Data-Intensive Applications,Martin Kleppmann,Engineering,2017,611,4.7,en
+5,Clean Code,Robert C. Martin,Engineering,2008,464,4.4,en
+6,Clean Architecture,Robert C. Martin,Engineering,2017,432,4.3,en
+7,The Pragmatic Programmer,Andrew Hunt,Engineering,2019,352,4.5,en
+8,Fluent Python,Luciano Ramalho,Engineering,2022,1012,4.6,en
+9,Hands-On Machine Learning,Aurelien Geron,Data,2022,861,4.5,en
+10,SQL Queries for Mere Mortals,John L. Viescas,Data,2018,960,4.2,en
+11,1984,George Orwell,Fiction,1949,328,4.2,en
+12,Animal Farm,George Orwell,Fiction,1945,112,4.0,en
+13,Homage to Catalonia,George Orwell,Fiction,1938,232,4.1,en
+14,Dune,Frank Herbert,Fiction,1965,688,4.3,en
+15,Atomic Habits,James Clear,Non-Fiction,2018,320,4.4,en
+16,Deep Work,Cal Newport,Non-Fiction,2016,296,4.2,en
+17,Digital Minimalism,Cal Newport,Non-Fiction,2019,304,4.1,en
+18,Slow Productivity,Cal Newport,Non-Fiction,2024,256,4.0,en
+19,Thinking Fast and Slow,Daniel Kahneman,Non-Fiction,2011,499,4.2,en
+20,Sapiens,Yuval Noah Harari,History,2011,443,4.4,en
+21,Homo Deus,Yuval Noah Harari,History,2015,450,4.2,en
+22,Factfulness,Hans Rosling,Non-Fiction,2018,341,4.4,en
+23,The Signal and the Noise,Nate Silver,Data,2012,534,4.0,en
+24,Weapons of Math Destruction,Cathy O'Neil,Data,2016,259,4.1,en
+25,The Art of Statistics,David Spiegelhalter,Data,2019,448,4.3,en
+26,Learning SQL,Alan Beaulieu,Data,2020,384,4.2,en
+27,Automate the Boring Stuff with Python,Al Sweigart,Engineering,2019,592,4.3,en
+28,Introduction to Algorithms,Thomas H. Cormen,Engineering,2022,1312,4.3,en
+29,The Mythical Man-Month,Frederick P. Brooks Jr.,Engineering,1995,322,4.0,en
+30,A Byte of Python,Swaroop C H,Engineering,2013,155,4.1,en
